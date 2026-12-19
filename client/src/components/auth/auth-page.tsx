@@ -18,7 +18,7 @@ export default function AuthPage({ subtitle, children }: AuthPageProps) {
   return (
     <div
       className={cn(
-        "flex min-h-screen flex-col items-center justify-center gap-10 bg-white text-black",
+        "flex min-h-dvh flex-col items-center justify-center gap-10 bg-white px-6 py-10 text-black",
         merriweather.className,
       )}
     >

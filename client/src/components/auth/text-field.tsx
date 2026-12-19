@@ -8,6 +8,7 @@ type TextFieldProps = {
   value: string;
   onChange: (value: string) => void;
   type?: string;
+  autoComplete?: string;
   icon?: LucideIcon;
   error?: string;
 };
@@ -19,6 +20,7 @@ export default function TextField({
   value,
   onChange,
   type = "text",
+  autoComplete,
   icon: Icon,
   error,
 }: TextFieldProps) {
@@ -34,6 +36,7 @@ export default function TextField({
         {Icon && <Icon className="h-5 w-5 text-neutral-400" />}
         <input
           type={type}
+          autoComplete={autoComplete}
           placeholder={placeholder}
           value={value}
           onChange={(event) => onChange(event.target.value)}
