@@ -52,6 +52,9 @@ INSTALLED_APPS = [
     "rest_framework",
     "corsheaders",
     "api.healthcheck",
+    "accounts",
+    "business",
+    "inventory"
 ]
 
 MIDDLEWARE = [
