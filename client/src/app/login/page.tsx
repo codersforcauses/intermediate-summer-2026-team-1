@@ -44,13 +44,14 @@ export default function LoginPage() {
       <form
         onSubmit={handleSubmit}
         noValidate
-        className="flex w-[400px] flex-col gap-10"
+        className="flex w-full max-w-[400px] flex-col gap-10"
       >
         <div className="flex flex-col gap-5">
           <TextField
             label="Email Address"
             type="email"
             placeholder="Enter email"
+            autoComplete="email"
             icon={Mail}
             value={email}
             onChange={setEmail}
@@ -60,6 +61,7 @@ export default function LoginPage() {
             label="Password"
             type="password"
             placeholder="Enter password"
+            autoComplete="current-password"
             icon={Lock}
             value={password}
             onChange={setPassword}
@@ -68,7 +70,7 @@ export default function LoginPage() {
         </div>
         <button
           type="submit"
-          className="h-12 rounded-full bg-neutral-700 text-white hover:bg-neutral-600"
+          className="h-12 rounded-full bg-neutral-700 text-white hover:bg-neutral-600 active:bg-neutral-800"
         >
           Log in
         </button>

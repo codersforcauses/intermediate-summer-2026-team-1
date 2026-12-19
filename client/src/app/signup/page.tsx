@@ -50,12 +50,13 @@ export default function SignupPage() {
       <form
         onSubmit={handleSubmit}
         noValidate
-        className="flex w-[400px] flex-col gap-10"
+        className="flex w-full max-w-[400px] flex-col gap-10"
       >
         <div className="flex flex-col gap-5">
           <TextField
             label="Name"
             placeholder="Enter business name"
+            autoComplete="organization"
             value={name}
             onChange={setName}
             error={errors.name}
@@ -64,6 +65,7 @@ export default function SignupPage() {
             label="Email Address"
             type="email"
             placeholder="Enter email"
+            autoComplete="email"
             icon={Mail}
             value={email}
             onChange={setEmail}
@@ -73,6 +75,7 @@ export default function SignupPage() {
             label="Password"
             type="password"
             placeholder="Enter password"
+            autoComplete="new-password"
             icon={Lock}
             value={password}
             onChange={setPassword}
@@ -81,7 +84,7 @@ export default function SignupPage() {
         </div>
         <button
           type="submit"
-          className="h-12 rounded-full bg-neutral-700 text-white hover:bg-neutral-600"
+          className="h-12 rounded-full bg-neutral-700 text-white hover:bg-neutral-600 active:bg-neutral-800"
         >
           Sign up
         </button>
