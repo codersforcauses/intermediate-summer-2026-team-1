@@ -1,3 +1,8 @@
-# from django.test import TestCase
+from django.test import TestCase
+from .models import Business
 
-# Create your tests here.
+class BusinessModelTests(TestCase):
+    def test_create_business(self):
+        biz = Business.objects.create(businessName="Burgers Inc.")
+        self.assertEqual(str(biz), "Burgers Inc.")
+        self.assertIsNotNone(biz.businessId)
